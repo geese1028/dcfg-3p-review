@@ -10,6 +10,8 @@ The [fictional SOP](examples/sample-sop.md) earns **3.5/10** in the [worked revi
 
 ## Try it
 
+Follow the [Codex and ChatGPT setup guide](https://datacenterfieldguides.com/blog/dcfg-3p-review#run-your-first-review). Then [compare the original and revised handover rules in 11 test cases](https://datacenterfieldguides.com/blog/dcfg-3p-review-example#tabletop-retest). The [AI Auditor guide](https://datacenterfieldguides.com/ai-auditor) explains when to review a written procedure and when to check a test report or monitoring log.
+
 ### Codex
 
 With a [Codex CLI that supports plugins](https://developers.openai.com/plugins/build/plugins), add this repository and install the plugin.
