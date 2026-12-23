@@ -1,0 +1,4 @@
+interface:
+  display_name: "3P 独立汇总与优先级裁决"
+  short_description: "综合完备性、专业和走读意见，按修订可降低的工程风险排序，交付管理摘要、工程整改和审计附录"
+  default_prompt: "请用 $dcfg-3p-synthesis 独立汇总这批 3P 评审，核对依据，比较只改三处时能防住的误判，按优先级输出三个层次，保留原评分和全部来源。"

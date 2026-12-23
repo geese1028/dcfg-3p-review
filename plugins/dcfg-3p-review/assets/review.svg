@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192">
+  <title>DCFG 3P Review</title>
+  <rect width="192" height="192" rx="40" fill="#171a1e"/>
+  <path d="M44 32H118L148 62V160H44Z" stroke="#d3e4f4" stroke-width="8" stroke-linejoin="round" fill="none"/>
+  <path d="M116 33V64H147M68 66H91M68 94H122M68 122H84" stroke="#7fa9cf" stroke-width="9" fill="none"/>
+  <path d="M100 124L112 136L132 112" stroke="#a9d9c0" stroke-width="9" fill="none"/>
+</svg>

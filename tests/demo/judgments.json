@@ -1,0 +1,5 @@
+{
+  "sop": {"freshness": [["J"]]},
+  "mop": {"membership": [["D"], ["C", "A"]]},
+  "eop": {"ownership": [["B"]]}
+}

@@ -1,0 +1,5 @@
+{
+  "sop": ["freshness"],
+  "mop": ["membership"],
+  "eop": ["ownership"]
+}

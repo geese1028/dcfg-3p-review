@@ -1,0 +1,17 @@
+{
+  "name": "dcfg",
+  "plugins": [
+    {
+      "name": "dcfg-3p-review",
+      "source": {
+        "source": "local",
+        "path": "./plugins/dcfg-3p-review"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Business & Operations"
+    }
+  ]
+}

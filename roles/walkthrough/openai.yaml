@@ -1,0 +1,6 @@
+interface:
+  display_name: "3P 当班工程师纸面推演"
+  short_description: "沿正常和异常路径逐步推演，指出当班人员在哪里必须猜测或可能误判"
+  default_prompt: "请用 $dcfg-3p-walkthrough 独立走读所附 3P 文件，给出纸面轨迹、卡点及复验方法。"
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,6 @@
+interface:
+  display_name: "3P 专业内容复核"
+  short_description: "按暖通、电气、弱电、消防和数据中心经理职责核对操作内容与交接依据"
+  default_prompt: "请用 $dcfg-3p-discipline 选取适用岗位，独立审查所附 3P 文件的技术判断和跨专业交接。"
+policy:
+  allow_implicit_invocation: false

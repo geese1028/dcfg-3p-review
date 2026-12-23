@@ -1,0 +1,38 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "dcfg-3p-review",
+  "version": "0.2.0",
+  "description": "Review a data center SOP, MOP or EOP for evidence gaps and decisions that need clarification.",
+  "author": {
+    "name": "Data Center Field Guides"
+  },
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "DCFG 3P Review",
+        "shortDescription": "Review a data center procedure",
+        "longDescription": "For data center teams reviewing an SOP, MOP or EOP. Identify unsupported decisions, trace them to the supplied document and check proposed revisions with paper examples. Includes a ten-point completeness score, a prioritized summary and an evidence appendix. Document review only. It does not authorize field work.",
+        "category": "Business & Operations",
+        "capabilities": [],
+        "logo": "./assets/review.svg",
+        "composerIcon": "./assets/review.svg",
+        "brandColor": "#7FA9CF",
+        "defaultPrompt": [
+          "Review my attached SOP, MOP or EOP. Show the three most important issues, evidence and a full report.",
+          "Compare the revised procedure against the original findings and flag any unresolved items.",
+          "Show me a complete review using the fictional handover example."
+        ]
+      }
+    }
+  },
+  "license": "MIT",
+  "keywords": [
+    "SOP",
+    "MOP",
+    "EOP",
+    "data center",
+    "handover",
+    "procedure review"
+  ],
+  "repository": "https://github.com/geese1028/dcfg-3p-review"
+}

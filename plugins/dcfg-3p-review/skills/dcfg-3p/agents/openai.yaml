@@ -1,0 +1,4 @@
+interface:
+  display_name: "DCFG 3P Review"
+  short_description: "Review a data center SOP, MOP or EOP with evidence"
+  default_prompt: "Use $dcfg-3p to review my attached procedure. Show the three highest-priority decisions and the full evidence report."
