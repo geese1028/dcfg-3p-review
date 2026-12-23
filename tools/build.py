@@ -27,7 +27,7 @@ def plugin_files():
 
 
 def standalone_files(plugin):
-    files = {"workflow.zh-CN.md": (ROOT / "docs/workflow.zh-CN.md").read_bytes()}
+    files = {"workflow.md": (ROOT / "docs/workflow.md").read_bytes()}
     for role in ROLES:
         name = "dcfg-3p-" + role
         meta = ROOT / "roles" / role

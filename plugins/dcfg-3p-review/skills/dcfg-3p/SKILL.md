@@ -1,12 +1,12 @@
 ---
 name: dcfg-3p
-description: "Review or recheck a data center SOP, MOP or EOP for evidence, engineering decisions and handover risks. Produce a 10-point assessment, prioritized findings and a traceable report. 数据中心 3P 程序评审、专业复核、纸面推演与修订复验。"
+description: "Review or recheck a data center SOP, MOP or EOP for evidence, engineering decisions and handover risks. Produce a 10-point assessment, prioritized findings and a traceable report."
 license: MIT
 ---
 
 # DCFG 3P Review
 
-Use the user's language for the entire report, including all table headers. The reference instructions are in Chinese. Use them for every language. Focus on document quality. Never authorize field work or infer actual plant conditions.
+Write the entire report in English, including table headings, findings and retests. Preserve section and figure numbers when translating evidence. Focus on document quality. Never authorize field work or infer actual plant conditions.
 
 ## Input
 

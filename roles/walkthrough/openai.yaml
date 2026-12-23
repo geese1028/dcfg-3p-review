@@ -1,6 +1,6 @@
 interface:
-  display_name: "3P 当班工程师纸面推演"
-  short_description: "沿正常和异常路径逐步推演，指出当班人员在哪里必须猜测或可能误判"
-  default_prompt: "请用 $dcfg-3p-walkthrough 独立走读所附 3P 文件，给出纸面轨迹、卡点及复验方法。"
+  display_name: "3P Shift Engineer Walkthrough"
+  short_description: "Trace normal and abnormal paths to find unsupported decisions"
+  default_prompt: "Use $dcfg-3p-walkthrough to independently walk through the attached 3P document. Show each tabletop path, where decisions stall and how to retest them."
 policy:
   allow_implicit_invocation: false

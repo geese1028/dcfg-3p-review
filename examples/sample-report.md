@@ -1,113 +1,130 @@
-# 监视平台值班交接 SOP 评审
+# Review of the Data Center Monitoring Handover SOP
 
-**3.5 / 10　建议退修**
+**3.5 / 10 · Return for revision**
 
-DCFG 3P Review　·　虚构双语样稿　·　未标版次　·　文件评审
+DCFG 3P Review · Fictional training sample · Revision unspecified · Document review
 
-本例来自四个独立角色对同一份样稿的实际评审。原文第 1 至 5 节可读，未提供配图、平台说明或受控交接制度。只评价文本和演练判例。
+Four independent roles contributed to the original review of the [sample SOP](sample-sop.md). Sections 1–5 were readable. No figures, platform documentation or controlled handover procedure accompanied the sample. This review covers the text and the tabletop exercise only.
 
-## 一　管理摘要
+## 1. Executive summary
 
-若记录中的截图时间也与截图一致，现行第4节会将第5节判为“已确认”，但截图和记录可能同取自旧缓存，时钟仍显示交班时间。建议改判“待复核”，直至能证明总览和告警数均对应交班时段内的有效采样。
+Under §4, the incoming operator would mark the exercise in §5 “Confirmed” if the recorded screenshot time matches the clock in the screenshot. Both the screenshot and the record could show the same cached values while the clock shows the handover time. **The recommended result is “Pending review”** until evidence ties both the overview and the active alarm count to samples taken within the permitted time window for this handover.
 
-**P1　确认条件缺少数据时效证据。** 请在第 2、4 节明确总览与告警数各自对应的采样时刻，补上缺证时的判定。只有一项已证实的独立缺口。
+**P1 · The confirmation rule lacks evidence of data freshness.** Revise §§2 and 4 to identify the sample time for each displayed value and specify the outcome when evidence is missing. The review established one independent defect.
 
-## 二　工程整改
+## 2. Engineering findings
 
-### 1　P1　旧缓存可被确认为交班时刻的正常状态
+### 1. P1 · Cached values can pass as a normal reading at shift change
 
-样稿 §1–5（第8、14、20、26、32行）　·　建议由监控专业与值班主管复核　·　来源 W1、L1、C1
+[sample-sop.md](sample-sop.md) §§1–5 · Suggested reviewers include the monitoring specialist and shift supervisor · Sources W1, L1 and C1
 
-**误判路径**　窗口恢复时先显示缓存，新数据到达才更新。旧画面和新画面都可能显示正常、零告警，截图与抄录相符，独立时钟也都显示交班时间。详情页的最近采样时间本身无法证明截图中的两项值已随该次采样更新。第5节无法区分两种画面，第4节却都判“已确认”。
+**How the error occurs.** When the window returns to view, it displays the cached overview until new data arrives. Both the cached and refreshed displays can show “Normal” with zero active alarms. In either case the record can match the screenshot and the independent clock can show the handover time. The latest sample time on the detail view alone cannot establish that both values in the screenshot reflect that sample. Section 5 leaves the two cases indistinguishable. Section 4 confirms both.
 
-**定级理由**　第4节会直接放行缺少采样证据的记录，交接结论随即失去依据，交付前无第二道核验。只读演练没有证据表明误判会直接中断服务。
+**Why P1.** Section 4 allows the operator to confirm the record without evidence of when the displayed values were sampled. No second check catches the unsupported conclusion before handover. The read-only exercise gives no evidence that an incorrect decision would directly interrupt service.
 
-**最小修订**　第2节分记截图时间与采样时间，附上能把该帧总览、告警数逐项对应到采样轮次的凭据。第4节写明采样时间相对交班时刻的有效范围。原条件全部满足且两项采样均可核实、均在范围内，才记“已确认”，否则记“待复核”。
+**Minimum revision.** In §2, record the screenshot time separately from the sample times. Attach evidence linking the overview and the active alarm count in that screenshot to their respective sampling cycles. In §4, define the acceptable range of sample times relative to shift change. Mark the handover “Confirmed” only when all existing conditions hold and both samples can be verified as falling within that range. Otherwise mark it “Pending review.”
 
-**纸面复验**　以第5节为底稿，原样、仅附过期缓存或仅附详情页最近采样时间，均应待复核。补齐两项与有效采样的对应凭据应确认。分别撤去任一项对应凭据、改为截图与记录不符、总览异常或告警非零，均应待复核。
+**Tabletop retest.** Start with §5. Assume the recorded screenshot time matches the clock in the screenshot unless a test specifies otherwise. After the confirmed case, reset to that case before changing each individual condition.
 
-本例不足三条，第三与第四、第五与第六的取舍均不适用。
+| Test case | Expected result under the revision |
+|---|---|
+| Use §5 as supplied. | Pending review |
+| Add only evidence of a cached sample outside the permitted time window. | Pending review |
+| Add only the latest sample time from the detail view. | Pending review |
+| Meet the existing conditions and link both displayed values to samples within the permitted time window. | Confirmed |
+| From the confirmed case, remove the evidence for the overview. | Pending review |
+| From the confirmed case, remove the evidence for the alarm count. | Pending review |
+| Keep the alarm count current but link the overview to a sample outside the permitted time window. | Pending review |
+| Keep the overview current but link the alarm count to a sample outside the permitted time window. | Pending review |
+| Make the screenshot and record disagree. | Pending review |
+| Change the overview to an abnormal state in both the screenshot and record. | Pending review |
+| Show a nonzero active alarm count in both the screenshot and record. | Pending review |
 
-## 三　审计附录
+There is only one confirmed finding, so the ranking cutoffs at three and five do not apply.
 
-### 完备性原分
+## 3. Audit appendix
 
-| 分项 | 得分 | 依据 |
+### Raw completeness scores
+
+| Criterion | Score | Evidence and gaps |
 |---|---:|---|
-| 01 文件身份 | 0 | 标题、§1明确交接任务，未见可唯一识别文件的受控标识，无法区分同名文件。 |
-| 02 现场边界 | 0.5 | §1、3、5限定共用只读窗口刚恢复显示，说明缓存与采样来源。缺少核对总览、告警和详情是否属于同一监视范围及数据轮次的依据。 |
-| 03 作业准备 | 0.5 | §1、2、4明确交班岗记录、接班岗核对及只读限制。未规定谁核实数据已更新、前提不满足时交谁处理。 |
-| 04 操作步骤与预期结果 | 0.5 | §4规定接班岗比对截图与记录，指定两种结果。§3的缓存与新数据分支未进入判定，缺少将核验动作连到两种结果的流程图。 |
-| 05 当时记录 | 0.5 | §2、5能把总览与告警数对应到截图时钟。不能追到对应采样、复核时刻和当次责任人，缺标注这些凭据位置的记录样图。 |
-| 06 不符合与回退 | 0.5 | §4将记录不符等情形留在“待复核”。未覆盖数据时效不明、谁保留责任及凭何退出待复核，缺分支图。 |
-| 07 转入应急 | 0 | §4只给交接状态，未将可观察的异常对应到首响应、应急程序或升级接收岗。适用的升级依据待补证。 |
-| 08 通知与交付 | 0.5 | §2、4可辨交班内容与接班岗。未区分状态核对与责任接收，缺接收生效时点、回执和待复核期间的跟踪责任。 |
-| 09 版本治理 | 0 | 全文未见复审触发条件、修订记录或副本更新要求。若另有受控制度，待补证。 |
-| 10 训练与修订 | 0.5 | §2、4、5给出恢复显示后的判定任务、观察项和待填结论。缺少从发现问题、修订到复验人、结论及必要再培训的追踪。 |
+| 01 Document identification | 0 | The title and §1 identify the task. No unique controlled identifier distinguishes this document from others with the same title. |
+| 02 Site and system boundaries | 0.5 | Sections 1, 3 and 5 describe the shared read-only window as it returns to view, the cache and the source of the sample time. They give no way to verify that the overview, alarm count and detail view cover the same monitored scope and sampling cycle. |
+| 03 Preparation | 0.5 | Sections 1, 2 and 4 assign recording to the outgoing operator and comparison to the incoming operator, with read-only access. They leave open who verifies the refresh and who handles unmet prerequisites. |
+| 04 Steps and expected results | 0.5 | Section 4 directs the incoming operator to compare the screenshot and record and gives two outcomes. The decision omits the cached and refreshed states described in §3. No flowchart connects the checks to the outcomes. |
+| 05 Contemporaneous records | 0.5 | Sections 2 and 5 tie the displayed status and alarm count to the screenshot clock. The record cannot be traced to the underlying samples, review time or responsible individual. No annotated example shows where to find that evidence. |
+| 06 Nonconformities and recovery | 0.5 | Section 4 leaves discrepancies “Pending review.” It omits uncertain data freshness, who retains responsibility and what evidence closes the review. No diagram shows these branches. |
+| 07 Emergency escalation | 0 | Section 4 assigns a handover status only. It does not connect observable abnormalities to an initial response, an emergency procedure or a role that receives escalations. The applicable escalation criteria remain unverified. |
+| 08 Notification and handover | 0.5 | Sections 2 and 4 identify what is handed over and who checks it. They do not distinguish checking a status from accepting responsibility. The effective time of transfer, acknowledgment and ownership of follow-up during review are unspecified. |
+| 09 Revision control | 0 | The document gives no review triggers, revision history or requirements for updating copies. Any separate controlled policy remains to be verified. |
+| 10 Training and revision | 0.5 | Sections 2, 4 and 5 present the decision after the window returns to view, the observations and a blank result field. The exercise lacks a record linking each issue to the revision, the person who retested it, the outcome and any necessary retraining. |
+| **Total** | **3.5 / 10** | |
 
-04、05、06 各自缺少可核图证。即使文字满足半分条件，各项也最多计 0.5 分。
+Criteria 04, 05 and 06 each lack verifiable visual evidence. Each therefore has a ceiling of 0.5 points even when the text meets the half-point requirements.
 
-### 四项关键缺陷
+### Four critical defect checks
 
-- 适用基线｜§1、3、5有范围及起始状态。采样与交班时刻的适用关系待补，不能据此断言现场无基线。
-- 关键动作无可核实的观测｜确认缺陷。§3虽提供采样时间，§4允许仅凭同源显示与独立时钟确认交班时状态，§5无法证实该次显示已更新。
-- 回退没有明确终点｜§4有“待复核”停留状态。只读任务无不可逆变更，未触发原路回退要求。续审条件仍缺。
-- 接收没有责任人｜§4明确接班岗核对，不能认定无人接收。待复核期间的责任延续和接管依据未写明。
+- **Applicable baseline.** Sections 1, 3 and 5 establish the scope and initial state. The acceptable timing of a sample relative to handover remains unknown. The sample does not establish whether the site has a baseline.
+- **Key decision without a verifiable observation.** Confirmed defect. Section 3 mentions a sample time, but §4 permits confirmation from two records of the same display and an independent clock. Section 5 cannot establish whether the displayed data had refreshed.
+- **Recovery without a defined endpoint.** Section 4 provides a holding state of “Pending review.” The read-only task makes no irreversible change that would require reversing the steps. Conditions for resuming the review are still missing.
+- **No identified recipient.** Section 4 assigns the check to the incoming operator, so the evidence does not support a finding that there is no recipient. Responsibility during review and the terms of transfer remain unspecified.
 
-**错误放行反例**　纸面两例均保留相同栏目、签认和交班时钟，截图与记录均为正常、零告警。只改变画面数据所属轮次。甲已证实为符合交班要求的新采样，乙仍为上次缓存。§4会同时确认，修订后仅甲可确认。§5未给采样归属，不能断定是甲或乙。
+**Counterexample to the confirmation rule.** Use two paper records with identical fields, sign-offs and handover clock readings. Both screenshots and records show “Normal” with zero active alarms. Vary only the sampling cycle behind the displayed values. Case A uses a verified fresh sample that meets the handover criteria. Case B uses the previous cached sample. Section 4 confirms both. The revision confirms only A. Section 5 does not say which sampling cycle supplied the values.
 
-### 专业复核与纸面推演
+### Specialist review and operator walkthrough
 
-样稿未标版本。仅审共用只读窗口能否证明交班时刻的监视状态。交班人员记录显示值，接班人员按第4节判定交接状态。
+The sample gives no revision number. The review asks whether the shared read-only window establishes monitoring status at shift change. The outgoing operator records the displayed values. The incoming operator applies §4.
 
-需核对与演练平台版本对应的显示说明和适用的交接时效规则，明确详情页最近采样时间能否同时代表所截总览和活动告警数，以及何种采样时间可用于本次交接。
+Check the display documentation for the platform version used in the exercise and the applicable handover timing rules. Establish whether the latest sample time in the detail view covers both displayed values in the screenshot and which sample times qualify for this handover.
 
-**有利情形**
+#### Case A · New data arrives before capture
 
-1. §1、§5（第8、32行）我作为接班人员，拿到只读窗口、截图和交班记录，状态栏空白。我的任务是按§4填写交接状态，记录应反映交班时刻。
-2. §2、§3（第14、20行）有利情形假设窗口恢复后先显示缓存，交班时刻的新数据在截图前已更新总览，显示仍为正常、零告警。交班人员按窗口抄录两项读数和右上角时钟，交出记录与截图。新数据已到是推演设定，接班人从这两份材料看不出来。
-3. §4、§5（第26、32行）我看到双方材料均为正常、零告警，截图时钟等于交班时刻。假设记录的截图时间也与截图相符，按§4填入“已确认”并结束。留给下一班的是两份一致的材料和判定，无法据此追溯总览对应的采样时刻。
+1. **Sections 1 and 5.** As the incoming operator, I have the read-only window, the screenshot and the handover record. The status field is blank. I must apply §4 to a record intended to describe monitoring status at shift change.
+2. **Sections 2 and 3.** The window first displays the cached overview. For this walkthrough, assume that new data for the handover arrives before capture. The refreshed display still shows “Normal” with zero active alarms. The outgoing operator copies both values and the clock reading from the upper right of the window, then gives me the record and screenshot. I cannot tell from those materials that the refresh occurred.
+3. **Sections 4 and 5.** Both materials show “Normal” and zero active alarms. The screenshot clock shows the handover time. Assuming the screenshot time in the record also matches, I enter “Confirmed” under §4 and finish. The next shift has matching materials and a decision, with no way to trace the overview to its sample time.
 
-**只改变一项事实**　只改变§3中新数据到达的时点，推迟至判定之后。第20行，窗口仍显示上次缓存的正常、零告警，独立时钟已到交班时刻。第14行，交班人员照录，交出的截图与记录同有利情形相同。第26行，我仍须填“已确认”。“其余情况”未拦住这一分支，下一班无法知道交班时刻的监视状态是否已被采到。无需假设真的发生过告警。
+#### Case B · Only the arrival time changes
 
-**首个无法确认的判断**　首个缺乏依据的判断在§4第26行。截图与记录一致，能否证明画面反映交班时刻？按条文两条路径都能签完，异常路径在写入“已确认”时错误结案。仅凭§5不能断定实际截到了缓存或新数据。推演没有卡在填表步骤。
+Delay the new data in §3 until after the decision. The window still shows the cached “Normal” status and zero active alarms. The independent clock has reached the handover time. Under §2, the outgoing operator copies the same values as in Case A. I receive identical materials and §4 still directs me to enter “Confirmed.” The “all other cases” provision misses this branch. The next shift cannot tell whether the system sampled the monitoring state at handover. This example requires no assumption that an alarm actually occurred.
 
-**待核**　样例未给出详情页最近采样与截图中总览及告警数的对应关系，也未规定哪次采样可代表交班时刻。需核实这两项才能采用详情页时间作证。§5未单列记录中的截图时间，以上两条轨迹都假定该字段核对一致。
+**First unsupported judgment.** In §4, does agreement between the screenshot and record establish that the display reflects conditions at shift change? Both paths allow the operator to complete the form. The error occurs when “Confirmed” closes Case B. Section 5 alone cannot establish which display the screenshot captured.
 
-### 来源与裁决
+**Open questions.** Before using the detail timestamp as evidence, verify its relationship to both values in the screenshot and establish which sample times qualify. Section 5 does not separately state the screenshot time entered in the record. Both walkthroughs assume it matches.
 
-**待核 · C2**　第1节限定记录只描述监视状态，第4节只判状态，第5节空栏也无法证明责任已转移。文件未写待复核的后续分工。由值班主管核对交接制度、复核分工与接收回执，查明责任转移条件前，不能认定登记状态会被当作已接管。
+### Sources and disposition
 
-#### C1　完备性 → 工程第 1 项
+**C2 remains open.** Section 1 limits the record to monitoring status. Section 4 assigns a status, and the blank field in §5 gives no evidence that responsibility has changed hands. The document leaves follow-up duties unspecified while review is pending. The shift supervisor should check the handover procedure, review assignments and acknowledgment of receipt. Until the transfer conditions are established, the review cannot conclude that recording a status counts as accepting responsibility.
 
-样稿 §2–5　截图与抄录能同时忠实反映旧画面。时钟只证明截图时刻，详情的最新采样时间单独也不能证明该帧总览及告警已刷新。
+#### C1 · Completeness review · Merged into engineering finding 1
 
-修订　补入适用的采样时效判据和同一窗口下两项显示对应的数据轮次凭据，分记截图与采样时刻。§4要求逐项核实，任一不符或无法核实均待复核。
+**Evidence from §§2–5.** Both the screenshot and the transcription can faithfully reproduce a cached display. The clock establishes the capture time. The latest sample time on the detail view alone cannot establish that the overview and alarm count in that frame have refreshed.
 
-复验　重跑甲乙和§5，再分别去掉总览、告警与该轮采样的对应凭据，均不得确认。保留原有记录不符及非零告警拦截。
+**Revision.** Define the applicable timing criteria. For the same window, link each displayed value to its sampling cycle and record capture and sample times separately. Require §4 to verify each link and keep the result “Pending review” if either check fails or cannot be completed.
 
-#### C2　完备性 → 待核
+**Retest.** Repeat Cases A and B and the original §5 exercise. Only A with supporting evidence should pass. Remove the link for the overview and then, in a separate run, the link for the alarm count. Neither run should pass. Retain the checks for mismatched records and nonzero alarms.
 
-样稿 §4–5　“待复核”没有后续责任安排，下一班可能把状态登记当成已经接管。
+#### C2 · Completeness review · Pending verification
 
-修订　分列状态结论与接收回执，写明待复核时的责任岗、复核或升级去向、复核所需证据及接收生效条件。
+**Evidence from §§4–5.** The procedure assigns no follow-up responsibility for “Pending review.” The incoming shift might interpret a recorded status as acceptance of responsibility.
 
-复验　分别模拟待复核和核验通过但缺回执，均应可定位当前责任岗且不能判已接管。补齐证据后须重新经过§4。
+**Proposed revision.** Separate the status decision from acknowledgment of receipt. Identify the responsible role during review, where to direct a review or escalation, the evidence required and when acceptance takes effect.
 
-#### L1　弱电监控 → 工程第 1 项
+**Retest.** Simulate a pending review and a successful check with no acknowledgment. In each case the current responsible role should be identifiable and the transfer should remain unconfirmed. Once the missing evidence is supplied, repeat §4.
 
-第8、14、20、26、32行　窗口刚恢复时，缓存总览与新数据都可能显示“正常”、零告警。独立时钟在两种情形下都可显示交班时间，截图和记录也可一致。第4节会把两者均判为“已确认”。第5节没有证据区分两者。
+#### L1 · Monitoring systems review · Merged into engineering finding 1
 
-修订　第2节补记与所截总览及告警数对应的采样时间和关联依据。第4节保留原条件，另要求两项数据均能证明符合交班时效要求。缺证、对应不明或超时均记“待复核”。
+**Evidence from §§1–5.** The cached and refreshed displays can both show “Normal” with zero active alarms as the window returns to view. The independent clock can show the handover time in either case, and the screenshot and record can agree. Section 4 confirms both cases. Section 5 gives no evidence to distinguish them.
 
-复验　以第5节为共同输入。原记录缺采样证据，或补入的采样时间仅对应过期缓存，均应判“待复核”。若补入证据能关联两项显示值且采样时间符合交班要求，才判“已确认”。
+**Revision.** In §2, record the sample times and evidence linking them to the captured overview and alarm count. Keep the existing §4 checks and require both values to meet the handover timing criteria. Missing evidence, uncertain links or samples outside the permitted time window should yield “Pending review.”
 
-#### W1　当班走读 → 工程第 1 项
+**Retest.** Start each run with §5. The original record without sample evidence and a record supported only by an expired cached sample should both remain “Pending review.” With all existing conditions met, “Confirmed” requires evidence linking both displayed values to qualifying samples.
 
-样稿 §1第8行、§2第14行、§3第20行、§4第26行、§5第32行　窗口先显示缓存，时钟独立运行。交班记录和截图可同时取自同一缓存画面。核对一致只能说明抄录相符，§4却允许把旧画面确认为交班时刻的状态。
+#### W1 · Shift operator walkthrough · Merged into engineering finding 1
 
-修订　在§2补记能与该画面中总览和告警数对应的采样时间及凭据，注明右上角时钟只表示截图时间。在§4保留原条件，增加按文件明确的交班时点判据核实该次采样的要求。证据缺失、无法对应或不满足判据均记“待复核”。
+**Evidence from §§1–5.** The window displays the cache first and the clock runs independently. The handover record and screenshot can come from the same cached display. Agreement establishes transcription accuracy. Section 4 nevertheless allows the operator to confirm that the old display represents the state at shift change.
 
-复验　用两套正常、零告警、截图时间及记录均相符的纸面材料重走§4。第一套附与画面对应且符合交班时点判据的采样凭据，应为“已确认”。第二套仅有上次缓存的过期采样，应为“待复核”。再遮去采样凭据，仅保留§5材料，也应为“待复核”。
+**Revision.** In §2, record the sample times and evidence tying them to the overview and alarm count shown in the screenshot. Specify that the upper-right clock gives the capture time only. Retain the existing §4 conditions and verify the samples against explicit handover timing criteria. Missing, untraceable or out-of-range evidence should yield “Pending review.”
 
-本例未推断现场异常或已发生误签。评分和纸面复验不构成现场授权。
+**Retest.** Walk through §4 with two sets of matching screenshots and records showing “Normal,” zero active alarms and matching capture times. The first set links the display to qualifying samples and should be “Confirmed.” The second set has only an expired cached sample and should remain “Pending review.” Hide the sample evidence and repeat with §5 alone. The result should again be “Pending review.”
+
+This review makes no finding that a site abnormality occurred or that anyone signed off in error. The score and tabletop retests confer no authority to perform work on site.

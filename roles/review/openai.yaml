@@ -1,4 +1,4 @@
 interface:
-  display_name: "DCFG 3P 文件评审"
-  short_description: "按 10 分制评审数据中心 SOP、MOP、EOP，核对图文、退修项和复验条件"
-  default_prompt: "用 $dcfg-3p-review 评审这份数据中心程序文件，先给出 10 分制总分和结论，再列出逐项证据、退修意见及复验办法。"
+  display_name: "DCFG 3P Document Review"
+  short_description: "Score procedures out of 10 and check evidence and revisions"
+  default_prompt: "Use $dcfg-3p-review to review this data center procedure. Start with the score out of 10 and the verdict. Then give the evidence for each criterion, the required revisions and how to retest them."

@@ -1,70 +1,70 @@
-# 3P 文件评分判据
+# Scoring criteria for 3P documents
 
-这张表用于评审数据中心 SOP、MOP、EOP 的文件质量。十项等权，满分固定为 10 分。每项只取 0、0.5 或 1 分。分数只反映本次材料能支持的判断。
+Use this rubric to assess the quality of data center SOPs, MOPs and EOPs. The ten criteria carry equal weight. The maximum is always 10 points. Each criterion earns exactly 0, 0.5 or 1 point. The score reflects only the judgments that the material under review can support.
 
-## 怎么判一项
+## How to score one criterion
 
-1. 先写出该项要回答的问题，找出能回答它的原文位置。可以是正文、表格、图、受控附件或可追溯的记录。
-2. **0.5 分是最低得分条件。** 另一班能从材料中确认表内所列的具体事实，但还缺一项会改变决定的依据。必须能分别写出“已经能确认什么”和“还不能确认什么”。
-3. **1 分要求证据充分。** 达到半分条件，且所有适用的关键判断均有依据。换一名审阅者，无需原作者补充口头说明，仍能得出相同结论。只改一个足以改变结论的条件，材料也能区分两种结果。
-4. **0 分表示未达到半分条件。** 仅有栏目名、套话、猜测或无法核对的引用，不能给半分。因附件未交或字迹无法辨认而无从核实时，注明“0 分，待补证”，列明所缺材料。已有独立的部分证据时按其实际覆盖程度计分。
+1. Write down the question the criterion must answer. Locate the evidence in the source. It may be in the text, a table, a figure, a controlled attachment or a traceable record.
+2. **Award 0.5 points when the evidence meets the minimum for partial credit.** Another shift can establish the specific facts listed in the table, but some evidence that could change the decision is still missing. Be able to state separately what is established and what remains unverified.
+3. **Award 1 point for sufficient evidence.** The material meets the half-credit threshold and supports every applicable critical judgment. Another reviewer can reach the same conclusion without oral clarification from the author. If one decisive condition changes, the material lets the reviewer distinguish the two outcomes.
+4. **Award 0 points when the evidence falls short of the minimum for half credit.** Field names, boilerplate, guesses or references that cannot be checked are insufficient on their own. When missing attachments or illegible entries prevent verification, write "0 points, evidence needed" and list the missing material. Credit independent partial evidence according to what it actually establishes.
 
-## 04、05、06 的图示要求
+## Visual evidence for criteria 04, 05 and 06
 
-先按下表判断内容是否达到 0、0.5 或 1 分，再独立检查图示。只有内容达到 1 分且相应图示通过时才能给 1 分。缺图、图不相关、图文冲突未解或关键分支漏画，最高 0.5 分。缺图本身不触发退修；不可借此把零分抬到半分。
+First use the scoring table to determine whether the content merits 0, 0.5 or 1 point. Then check the visual evidence separately. Full credit requires both content worth 1 point and a qualifying visual for that criterion. A missing or irrelevant figure, an unresolved conflict between text and figure, or an omitted critical branch limits the score to 0.5. A missing figure alone does not trigger return for revision. The cap cannot raise a score of 0 to 0.5.
 
-| 项目 | 能支持满分的图示 | 单独不足以支持满分的例子 |
+| Criterion | Visual evidence that can support full credit | Examples insufficient on their own |
 | --- | --- | --- |
-| 04 操作步骤与预期结果 | 步骤流程图、标注设备图或前后状态对照图。能把关键动作与预期观察结果、判断分支对应到正文。 | 只有设备外观、系统总图或动作顺序，看不出结果如何判断。 |
-| 05 当时记录 | 带标注的填写样图、趋势图、时间线或记录界面截图。能关联具体步骤、实见结果、时刻及签认或复核的凭据位置。 | 空白表格截图、只写计划用时的流程图，或不对应当次任务的读数。 |
-| 06 不符合与回退 | 分支流程图或状态图。可从关键偏差追至停止点、各适用阶段的可达终点及验证、移交依据。 | 只有正常恢复路线、单一“否”箭头、没有终点或退出条件的重试循环。 |
+| 04 Steps and expected results | A flowchart, annotated equipment diagram or comparison of states before and after an action. It must connect critical actions, expected observations and decision branches to the written steps. | A photograph of equipment, a system overview or a sequence of actions that gives no basis for judging the result. |
+| 05 Contemporaneous records | An annotated example of a completed form, trend plot, timeline or screenshot of the recording interface. It must link a specific step, the observed result, the time and the location of evidence of sign-off or review. | A screenshot of a blank form, a flowchart showing only planned durations or readings unrelated to the task under review. |
+| 06 Nonconformities and recovery | A branching flowchart or state diagram. For each critical deviation, the reviewer can trace the stop point, attainable end states at each applicable stage, and evidence for verification and handover. | Only the normal restoration path, a single "No" arrow or a retry loop without an end state or exit condition. |
 
-- 一张图可兼顾多项。逐项列明“图号或位置、节点、对应步骤、支持的判断”。一份文件里有图，不代表所有任务或三项都已覆盖。受控附件中的图可用，但必须已实际核读并能对应版次和对象。
-- 可读的矢量图、照片、截图和带有明确图形关系的原生流程图均可。图题、空占位、装饰图、纯文字或普通行列表格的截图不算。抽取文字时另核嵌图、图形对象和链接附件。渲染异常时检查原图及其文字层。仍看不清则说明“图待核”，现有证据最高 0.5 分。
-- 模板设计可用明确标注的示意图或模拟记录。评实际执行须核同一轮的证据，不能用模拟图、历史工单或评审者事后补画的图证明本次执行。缺图时建议具体补画内容，不代原稿补分。
+- One visual may support several criteria. For each, cite the figure number or location, node, corresponding step and judgment it supports. Check each task and criterion separately. A figure in a controlled attachment qualifies only after the reviewer has inspected it and matched its revision and subject to the task.
+- Accept readable vector drawings, photographs, screenshots and native flowcharts with explicit graphical relationships. Captions, empty placeholders, decorative illustrations, plain text and screenshots of ordinary rows and columns do not qualify. Alongside text extraction, check embedded images, drawing objects and authorized linked attachments. If rendering fails, inspect the original graphic and its text layer. If it remains illegible, mark "visual unverified" and award at most 0.5 on the available evidence.
+- For template design, a clearly labeled illustration or simulated record may qualify. For actual execution, verify evidence from the same run. A simulated figure, an earlier work order or a drawing added later by the reviewer cannot establish what happened on this occasion. If a visual is missing, specify what it should depict. Give the original no credit for the suggested addition.
 
-## 十项逐条对照
+## The ten criteria
 
-每行先查半分条件，再查满分条件。只核对本任务适用的判断。04、05、06 的图示要求始终保留。
+For each row, test the half-credit requirement before the additional conditions for full credit. Check only decisions applicable to this task. Always retain the visual requirements for 04, 05 and 06.
 
-| 评审项 | 0 分的典型情形 | 0.5 分至少要看见什么 | 1 分还要能确认什么 |
+| Criterion | Typical reason for 0 | Minimum evidence for 0.5 | Additional evidence for 1 |
 | --- | --- | --- | --- |
-| 01 文件身份 | 仅有“操作规程”之类的通用题名，分不清是哪份程序。 | 有明确任务和可区分该文件的编号或唯一标识。 | 由标识查到版次、编审批准和生效范围，能把当次记录对应到有效版本，排除同名旧版。 |
-| 02 现场边界 | 只写设备类别，看不出适用对象或起始状态。 | 能定位具体对象或范围，并指出至少一项适用的起始状态或路径。 | 由配置依据核对实际路径、受影响服务、排除条件和观测来源。同型设备换了路径时，能判断原条件是否还适用。 |
-| 03 作业准备 | 只写“做好准备”“确保安全”。 | 列出本任务所需的具体岗位、许可、风险控制、工具或备件中至少一项可核查的要求。 | 对各项必要条件，能指出谁凭什么核实、谁有权放行、哪一项缺失会阻止继续及交给谁处理。 |
-| 04 操作步骤与预期结果 | 只有工作目标或“检查正常”，没有可辨认的具体动作和对象。 | 至少一步写清对什么对象做什么，以及要确认的结果或下一步所依赖的条件。 | 图文对应。关键步逐一对应责任岗、动作、预期结果、判断依据和偏差去向。指令与实际响应、可以分别失败的结果均能分开判断。 |
-| 05 当时记录 | 只有整单完工签名，无法追到哪一步发生了什么。 | 至少一项具体步骤能把结果与时间或签认人对应起来。 | 有记录图证。各关键步能追到实见值或凭据、实际时刻、执行人及适用的复核人。限时与实耗可区分，能还原两轮记录首次出现差异的位置。 |
-| 06 不符合与回退 | 只有正常完工后的恢复，或笼统写“异常时回退”。 | 至少一项明确偏差能对应到停止点、退出决定或指定停留状态。 | 有异常退出图示。各适用阶段都能定位最后合格步、可达终点、验证依据、保管岗和未决事项。原路不可退时仍有明确终点。 |
-| 07 转入应急 | 只写“异常按预案处理”，没有可识别的触发现象和去向。 | 至少一种可观察现象能对应到明确的应急程序、首响应或升级接收岗。 | 由现象能独立选案，调用方的实际状态符合接收程序入口。能核对首响应、升级或退出条件，以及中断作业和许可的责任归属。 |
-| 08 通知与交付 | 只写“通知相关人员”或“填写报告”，看不出谁接收什么。 | 至少一项具体通知或交付内容有明确收件方、接收岗或可辨认的回执。 | 各适用交接点能分清谁在何时接了什么、凭什么确认、限制由谁跟踪。交工、接管、恢复资格和对端结果不会相互代签。 |
-| 09 版本治理 | 只有年份、版号或签批栏，无修订管理依据。 | 至少有一项具体复审触发条件、可追溯的修订记录或受控副本更新要求。 | 变更能追到影响范围、关联程序复审、批准、生效、分发及旧版撤回。能判断一个未更新的现场副本如何处置。 |
-| 10 训练与修订 | 只要求“熟悉程序”或只留培训签名，没有任务或问题记录。 | 有可核对的演练任务和观察结果要求，或有具体偏差及对应的修订、复验安排。 | 同一问题可追到提出人、观察事实、修订内容、实际复验人、复验结论及适用的再培训。能区分已经改稿与已经验证有效。 |
+| 01 Document identification | A generic title such as "Operating Procedure" leaves the document indistinguishable from others. | A defined task and a document number or other unique identifier. | The identifier leads to the revision, authorship, review, approval and scope of applicability. The record for this task can be matched to the effective revision, excluding earlier versions with the same name. |
+| 02 Site and system boundaries | Only an equipment category is given. The specific subject or initial state is unclear. | The reader can locate the specific object or scope and identify at least one applicable starting condition or path. | Configuration evidence identifies the actual path, affected services, exclusions and observation sources. If equipment of the same type uses a different path, the reader can determine whether the original conditions still apply. |
+| 03 Preparation | Generic reminders such as "Be prepared" or "Ensure safety". | At least one verifiable requirement for a particular role, permit, risk control, tool or spare part needed for this task. | For every prerequisite, the reader can identify who verifies it, what evidence they use, who can authorize the work to proceed, which omissions block progress and who handles them. |
+| 04 Steps and expected results | Only an objective or "Check normal" appears, with no identifiable action and object. | At least one step specifies what to do to which object and the result to confirm or the condition the next step depends on. | Text and visual evidence agree. Every critical step identifies the responsible role, action, expected result, decision criteria and path for deviations. The reader can distinguish a command from the actual response and judge independently any outcomes that can fail separately. |
+| 05 Contemporaneous records | A single completion signature covers the entire job. It is impossible to reconstruct what happened at a specific step. | At least one specific step links a result to a time or a person signing off. | Record visuals support traceability. Each critical step can be traced to the observed value or evidence, actual time, operator and any required reviewer. Time limits can be distinguished from elapsed time. The records allow a reviewer to locate the first divergence between two runs. |
+| 06 Nonconformities and recovery | Only restoration after normal completion is covered, or the text merely says "Roll back if abnormal". | At least one defined deviation leads to a stop point, an exit decision or a specified holding state. | A visual shows the exception and exit paths. At every applicable stage, the reader can identify the last satisfactory step, an attainable end state, verification evidence, the role retaining custody and any outstanding issues. There is a defined end state even when reversing the original steps is impossible. |
+| 07 Emergency escalation | "Follow the emergency plan if abnormal" leaves the trigger and destination unidentified. | At least one observable condition points to a specific emergency procedure, initial response or role receiving the escalation. | The observed condition alone lets the reader select the appropriate response. The actual state at transfer satisfies the receiving procedure's entry conditions. The reader can verify the initial response, escalation or exit conditions, and responsibility for interrupted work and permits. |
+| 08 Notification and handover | "Notify the relevant personnel" or "Complete a report" leaves who receives what unclear. | At least one specific notification or deliverable has an identified recipient, receiving role or recognizable acknowledgment. | For each applicable handover, the evidence identifies who accepted what, when, how acceptance was confirmed and who tracks restrictions. Completion, transfer of control, eligibility for restoration and the result at the receiving end each have distinct evidence. One sign-off cannot substitute for another. |
+| 09 Revision control | A year, revision number or approval box alone gives no basis for managing changes. | At least one specific review trigger, traceable change record or requirement to update controlled copies. | Each change can be traced to its scope of impact, review of related procedures, approval, effective date, distribution and withdrawal of earlier copies. The reader can determine what to do with an outdated field copy. |
+| 10 Training and revision | "Know the procedure" or a training signature alone gives no record of the exercise or issue. | A verifiable exercise task with required observations and results, or a specific deviation with corresponding plans for revision and retest. | The same issue can be traced to the person who raised it, observed facts, revision, actual retester, retest outcome and any necessary retraining. The evidence distinguishes a completed edit from a verified effective change. |
 
-## 如何处理容易打出不同分数的情况
+## Resolving common scoring disagreements
 
-- **空白模板和已执行记录分开评。** 评设计时，检查规则和字段能否让人作出判断并留证，空栏本身不扣分。评执行时，需要同一轮的实际记录。设计了签认栏只能证明有这个位置。评版本管理或训练流程设计时，可用可执行的受控流程和表单证明设计，声称已完成撤旧或复验则要查实绩。
-- **同一行可以证明不同事实。** 第 4 项核对如何判定结果，第 5 项核对能否还原当时事实，第 8 项核对责任是否交接。对每一项分别指出证据。一个“完成”勾选框不能同时证明三件事。
-- **多份合评先界定范围。** 对同一任务相互衔接的程序，沿可关联的版次和同一次记录逐项评分。任一适用关键分支存在未解反例，该项不能给 1 分。其余部分达到半分条件时给 0.5 分。不得用其他工单的成功记录填补缺口。独立任务分别给分，用户要求整套合评时注明抽查范围，按同一规则逐项给出整套分。
-- **有分也可能退修。** 适用基线缺失、关键动作无可核实的观测、回退没有明确终点、接收没有责任人，适用且证实任一项即建议退修。缺少外部资料时先列待补证，不能推断现场没有措施。已按证据计分后不另扣一次。
+- **Assess blank templates and completed records separately.** For design, check whether the rules and fields let a person decide and retain evidence. Empty fields alone cost no points. For execution, require actual records from the same run. A sign-off field establishes only that a space exists. An executable controlled process and its forms can establish the design of revision control or training. A claim that old copies were withdrawn or a retest was completed requires performance records.
+- **One row may establish several distinct facts.** Criterion 04 checks how the result is judged, 05 checks whether the facts at that time can be reconstructed, and 08 checks whether responsibility transferred. Identify the evidence for each separately. A single "Complete" checkbox cannot establish all three.
+- **Define the scope of a combined review first.** For procedures linked to the same task, score each criterion using traceable revisions and records from that run. An unresolved counterexample on any applicable critical branch rules out full credit for that criterion. Award 0.5 if the remaining evidence meets the half-credit requirement. Never use success on another work order to fill the gap. Score independent tasks separately. If the user requests a score for the whole set, disclose the sample and apply the same rules criterion by criterion to the set.
+- **A scored document may still require revision.** Check for a missing applicable baseline, a critical action with no verifiable observation, rollback with no defined end state, and a handover with no one responsible for acceptance. Recommend return for revision if any applicable defect is confirmed. Mark missing external material as evidence needed. The site may still have controls. After scoring the evidence, make no further deduction for the same defect.
 
-## 同一套判据如何用于三种程序
+## Applying the criteria to each procedure type
 
-| 程序 | 第 6 项要看什么 | 第 7 项要看什么 |
+| Procedure | What to check for 06 | What to check for 07 |
 | --- | --- | --- |
-| SOP | 日常条件不满足时，例行任务停在哪里、谁负责保留当前状态。 | 哪种现象需要升级，接收程序能否覆盖当时的实际状态。 |
-| MOP | 变更前后哪些退出路径仍可用，原路不可退时由谁核验并接收。 | 中断时如何转交事件，原作业、限制和许可由谁继续负责。 |
-| EOP | 当前处置未能达到预期时，如何识别受限状态、确认责任和下一次复核。 | 单凭现象能否进入本案、识别首响应、升级和交接条件。 |
+| SOP | Where does the routine task stop when normal conditions are unmet? Who maintains the current state? | Which observations require escalation? Does the receiving procedure cover the actual state at that time? |
+| MOP | Which exit paths remain available before and after the change? Who verifies and accepts the outcome if reversal is impossible? | How is the incident handed over when work is interrupted? Who remains responsible for the original work, restrictions and permits? |
+| EOP | If the response fails to produce the expected result, how does the reader identify the restricted state, confirm responsibility and establish the next review? | Can the reader use observed conditions alone to enter this procedure and identify the initial response and the conditions for escalation and handover? |
 
-按程序职责找等效证据。没有不可逆操作的 SOP 无须虚构不可逆点。EOP 无须为了得分再引用另一份 EOP。属于通用制度的内容可由已核对的受控引用支撑，无须整段抄入任务卡。
+Look for equivalent evidence suited to the procedure's role. An SOP with no irreversible action needs no invented point of no return. An EOP need not cite a second EOP to earn credit. A verified controlled reference can establish a general policy without reproducing the entire passage on the task card.
 
-## 用同一件事检验三档分数
+## Three scores for the same decision
 
-以第 8 项为例，只改变交接记录，其他条件不变。
+For criterion 08, vary only the handover record. Hold all other conditions constant.
 
-| 得分 | 材料 | 另一班能得出什么结论 |
+| Score | Material | What the next shift can determine |
 | --- | --- | --- |
-| 0 | “完工后通知相关人员。” | 无法确定通知对象和接收范围。 |
-| 0.5 | “完工报告发给值班长”，附发送时间。 | 能确认报告发给谁，仍不清楚谁实际接手、何时生效、限制由谁跟踪。 |
-| 1 | 同一工单分别记录交工、值班长签收的时间及范围、仍有效的限制、责任岗、复查时点和另行批准恢复资格的依据。 | 能辨认“已交工未接收”和“已接收但仍受限”。若拿走接收回执，材料仍能正确显示待接收。 |
+| 0 | "Notify the relevant personnel after completion." | The reader cannot identify the recipient or scope of acceptance. |
+| 0.5 | "Send the completion report to the shift supervisor." The time sent is recorded. | The recipient is identifiable. Who actually took over, when the transfer became effective and who tracks restrictions remain unclear. |
+| 1 | The same work order separately records completion, the time and scope of the shift supervisor's acknowledgment, remaining restrictions, the responsible role, the next review time and evidence for separate authorization to restore service. | The reader can distinguish "work complete, acceptance pending" from "accepted with restrictions". Removing the acknowledgment still leaves the record correctly showing acceptance pending. |
 
-每项输出应让读者查到原文位置、已证事实、缺失依据及分数。给 0.5 分时，指出补什么才能到 1 分。给 1 分时，说明哪种误判能被拦住。给 0 分时，区分已确认的文件缺口和资料待补。
+For every criterion, give the source location, facts established, evidence missing and score. For 0.5, specify the evidence that would raise the score to 1. For 1, explain which wrong decision the evidence would prevent. For 0, distinguish a confirmed document gap from material still needed.

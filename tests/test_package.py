@@ -1,4 +1,4 @@
-"""Check the two distributions and the arithmetic in both worked reports."""
+"""Check the two distributions and the arithmetic in the worked report."""
 
 import json
 import re
@@ -46,18 +46,32 @@ class PackageTest(unittest.TestCase):
                              (refs / "scoring.md").read_bytes())
 
     def test_report_score_and_visual_cap(self):
-        previous = None
-        for filename in ("sample-report.md", "sample-report.en.md"):
-            report = (ROOT / "examples" / filename).read_text(encoding="utf-8")
-            rows = re.findall(r"^\| (\d\d) [^|]+\| ([\d.]+) \|", report, re.MULTILINE)
-            self.assertEqual([int(n) for n, _ in rows], list(range(1, 11)))
-            scores = [float(s) for _, s in rows]
-            self.assertTrue(set(scores) <= {0, 0.5, 1})
-            self.assertLessEqual(max(scores[3:6]), 0.5)  # The sample provides no figures.
-            self.assertIn(f"**{sum(scores):g} / 10", report)
-            if previous is not None:
-                self.assertEqual(scores, previous)
-            previous = scores
+        report = (ROOT / "examples/sample-report.md").read_text(encoding="utf-8")
+        rows = re.findall(r"^\| (\d\d) [^|]+\| ([\d.]+) \|", report, re.MULTILINE)
+        self.assertEqual([int(n) for n, _ in rows], list(range(1, 11)))
+        scores = [float(s) for _, s in rows]
+        self.assertTrue(set(scores) <= {0, 0.5, 1})
+        self.assertLessEqual(max(scores[3:6]), 0.5)  # The sample provides no figures.
+        self.assertIn(f"**{sum(scores):g} / 10", report)
+
+    def test_english_distribution(self):
+        # Check the sources and both archives, including metadata and filenames.
+        non_english = re.compile(r"[\u3000-\u303f\u3400-\u9fff\uf900-\ufaff\uff01-\uffef]|zh[-_]cn", re.I)
+
+        def check(name, data):
+            self.assertIsNone(non_english.search(name), name)
+            self.assertIsNone(non_english.search(data.decode("utf-8")), name)
+
+        for folder in ("docs", "examples", "plugins", "roles", "tests", "tools", ".agents"):
+            for source in (ROOT / folder).rglob("*"):
+                if source.is_file() and source.suffix in {".md", ".py", ".json", ".yaml", ".svg"}:
+                    check(source.relative_to(ROOT).as_posix(), source.read_bytes())
+        for readme in ROOT.glob("README*"):
+            check(readme.name, readme.read_bytes())
+        for archive in (ROOT / "downloads").glob("*.zip"):
+            with ZipFile(archive) as package:
+                for name in package.namelist():
+                    check(name, package.read(name))
 
 
 if __name__ == "__main__":

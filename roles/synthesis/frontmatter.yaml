@@ -1,3 +1,3 @@
 name: dcfg-3p-synthesis
-description: 独立汇总数据中心 SOP、MOP、EOP（3P）的完备性、专业评审和当班推演意见。用于多路评审后的证据裁决、去重、按优先修订能减少的工程风险排序、前三项管理摘要、前五项工程整改和全量审计追溯。支持直接复用既有评审，不重打完备性分数。
+description: "Independently reconcile completeness reviews, specialist findings and shift walkthroughs for data center SOPs, MOPs and EOPs. Verify evidence, merge duplicates and rank revisions by the engineering risk each would reduce. Summarize the top three for management, highlight the top five for engineering and retain a full audit trail. Reuse existing reviews and preserve the original completeness scores."
 license: MIT

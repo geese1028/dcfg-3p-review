@@ -1,12 +1,12 @@
 # DCFG 3P Review
 
-[简体中文](README.zh-CN.md) · [Download plugin](https://github.com/geese1028/dcfg-3p-review/raw/refs/heads/main/downloads/dcfg-3p-review.zip) · [Download four skills](https://github.com/geese1028/dcfg-3p-review/raw/refs/heads/main/downloads/dcfg-3p-skills.zip) · [Sample report](examples/sample-report.en.md)
+[Download plugin](https://github.com/geese1028/dcfg-3p-review/raw/refs/heads/main/downloads/dcfg-3p-review.zip) · [Download four skills](https://github.com/geese1028/dcfg-3p-review/raw/refs/heads/main/downloads/dcfg-3p-skills.zip) · [Sample report](examples/sample-report.md)
 
 Review a data center **SOP** (standard operating procedure), **MOP** (method of procedure) or **EOP** (emergency operating procedure). Find decisions the text allows without enough evidence, propose the smallest useful revision and test it on paper.
 
 **Would you accept this handover?** The screenshot says “Normal,” the alarm count is zero and the time is correct. The record matches. But the display can load cached values while its clock keeps running. What proves that *both* readings belong to this shift change?
 
-The [fictional SOP](examples/sample-sop.md) earns **3.5/10** in the [worked review](examples/sample-report.en.md). Three reviewers flagged the same decision. The report merges their evidence into one P1 finding. Its retest changes only the data freshness evidence and checks whether the handover decision changes.
+The [fictional SOP](examples/sample-sop.md) earns **3.5/10** in the [worked review](examples/sample-report.md). Three reviewers flagged the same decision. The report merges their evidence into one P1 finding. Its retest changes only the data freshness evidence and checks whether the handover decision changes.
 
 ## Try it
 
@@ -28,8 +28,8 @@ For your own review, select a redacted procedure and its relevant page images. S
 ### ChatGPT or another client
 
 - **ChatGPT web.** If [your workspace allows ZIP imports](https://help.openai.com/en/articles/20001256-plugins-in-chatgpt), open Plugins → Add ZIP file and choose [dcfg-3p-review.zip](https://github.com/geese1028/dcfg-3p-review/raw/refs/heads/main/downloads/dcfg-3p-review.zip). Select DCFG 3P Review and ask for the fictional example. The repository source archive has a different layout.
-- **Separate reviewers.** Extract [dcfg-3p-skills.zip](https://github.com/geese1028/dcfg-3p-review/raw/refs/heads/main/downloads/dcfg-3p-skills.zip) and add the four directories to your client's skills directory. Each contains a complete role. Follow the [coordination guide in Chinese](docs/workflow.zh-CN.md) or the sequence below.
-- **Manual use.** Supply the [instructions](plugins/dcfg-3p-review/skills/dcfg-3p/SKILL.md) with their [references](plugins/dcfg-3p-review/skills/dcfg-3p/references) to a capable model. The detailed rules are written in Chinese. Request a report in your preferred language.
+- **Separate reviewers.** Extract [dcfg-3p-skills.zip](https://github.com/geese1028/dcfg-3p-review/raw/refs/heads/main/downloads/dcfg-3p-skills.zip) and add the four directories to your client's skills directory. Each contains a complete role. Follow the [coordination guide](docs/workflow.md) or the sequence below.
+- **Manual use.** Supply the [instructions](plugins/dcfg-3p-review/skills/dcfg-3p/SKILL.md) with their [references](plugins/dcfg-3p-review/skills/dcfg-3p/references) to a capable model. The instructions, scoring criteria and reports use English throughout.
 
 ## What each reviewer receives
 

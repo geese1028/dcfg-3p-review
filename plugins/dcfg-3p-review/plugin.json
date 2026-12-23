@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "dcfg-3p-review",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Review a data center SOP, MOP or EOP for evidence gaps and decisions that need clarification.",
   "author": {
     "name": "Data Center Field Guides"

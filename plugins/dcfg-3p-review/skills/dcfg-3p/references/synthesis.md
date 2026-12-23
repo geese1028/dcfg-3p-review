@@ -1,55 +1,62 @@
-# 3P 独立汇总
+# 3P independent synthesis
 
-裁决文件需要如何修订。先问「若只能改三处，哪三处能减少最多有证据支持的错误决定？」优先级标明修订紧迫性，入选前三还须说明这一次改动能额外拦住什么。纸面意见不构成现场放行、事故分级、操作指令或替代应急处置。使用脱敏称谓、相对位置和条件关系，隐藏真实标识、口令、人员和站点参数。
+Write all findings, headings and tables in English. Keep the original section and figure numbers when translating evidence.
 
-## 一、隔离输入
+Decide how to revise the document. Begin by asking, "If we could make only three changes, which three would do the most to prevent the mistakes the evidence shows a reader could make?" Priority indicates urgency. Each change in the top three must also explain what additional error it would prevent. A paper review cannot authorize field work, classify an incident, direct operations or replace an emergency response. Use generic names, relative locations and relationships between conditions. Omit real identifiers, passwords, personal details and site parameters.
 
-1. 每份、每版分别汇总。收齐同版的图文、表单、例外和引用范围，记录缺页、不可辨处和外部依据是否可见。已有评审可直接复用。缺原文时标记「仅据评审暂排」，不可声称已核原文。
-2. 由协调人封存角色、分数、提交次序、历史结果和验证题。给独立汇总人打乱的中性编号及每条的位置、事实、最小修订和复验。专业人数、措辞、原顺序和票数都没有排序权重。若无法隔离，说明实际条件。
-3. 逐条回查相关段落前后、例外和附图。先找反证，尤其是后文已有的拦截和明确指向的有效附件。只处理本批意见，不在复测中另开新一轮问题发现。必要时向原审查人索取材料并标记新增证据。
+## 1. Isolate the inputs
 
-## 二、裁决与合并
+1. Handle each document and revision separately. Gather text, figures, forms, exceptions and the scope of references for the same revision. Record missing pages, unreadable sections and whether outside evidence is available. Existing reviews may be reused. If the original document is unavailable, label the result **Provisional ranking based on reviews alone**. Never claim to have checked the original in that case.
+2. The coordinator withholds roles, scores, submission order, historical results and evaluation questions. Assign neutral IDs, shuffle the findings and give the independent reviewer only the location, facts, minimum revision and paper retest for each finding alongside the document evidence. The number of specialists, wording, original order and vote count carry no ranking weight. Disclose any limits on isolation.
+3. Check the surrounding passages, exceptions and figures for each finding. Look first for counterevidence, especially later checks that prevent the error and valid attachments the document explicitly identifies. Work only with the current set of findings. Do not start another round of issue discovery during a retest. Request missing material from the original reviewers when necessary and label any new evidence.
 
-- **证实**。可指出具体位置、相互冲突的两端或缺条件的决定，给出本文件容许的误判、一次最小修订及可判真假的纸面复验。文件未说明只能证明文件缺口。不能据此断言现场没有控制。
-- **待核**。判断依赖未见配置、图纸、制度或现场事实。列清责任岗位、须取得的证据和核实前不能作出的结论。若可能改变高后果决定，加「关键待核」并在管理层另列。已证实的文件缺口可单列，未知后果不得作为升级依据。
-- **编辑**。只改善字句、格式、阅读或一般最佳实践，不能提出不同的执行或复核判断。**撤回**。已被具体条文、例外、图表或边界排除。写清反证位置。分歧保留原意与采信理由。
-- **以一次需要作出的决定为一条。** 在材料中找到所涉对象、触发状态、决定时点、接受或拒绝的结果。多条意见描述同一决定的前提、误用的凭据、后果与复验时，合回这一次决定。反例、图文冲突两端和必要的时间关系要留在正式四栏里。原意见中的独立子项和测试细节全部保留在来源记录里。
-- **做拆分反验。** 改好甲后乙仍会导致另一次独立决定出错，才拆成两条。若乙只是甲的另一种表述、一个观测点、状态证明或关闭方法，保留为甲的证据。可拆分母项并编号。不得把互不依赖的决定塞进一个宽泛题名，也不得把一个判断的前提和结果拆到两个名次。
-- **追溯。** 每个原号或显式拆出的子号恰好对应一条证实项、待核、编辑或撤回。合并须列全来源。原始记录供审计，不替代正式清单里的关键事实。
+## 2. Decide which findings stand and which belong together
 
-## 三、定级与选择前三处修订
+- **Confirmed.** Cite the exact location and identify both sides of a conflict or the condition missing from a decision. Show the mistaken decision the document permits, one minimal revision and a paper retest with a clear pass or fail result. Silence establishes only a gap in the document. It cannot establish the absence of a control at the site.
+- **Unverified.** The judgment depends on unseen configuration, drawings, policies or field facts. Identify the responsible role, the evidence required and the conclusion that must wait. If the uncertainty could change a decision with serious consequences, mark it **Critical unverified issue** and list it separately in the management summary. Record any confirmed document gap separately. An unknown consequence cannot justify escalating the priority.
+- **Editorial.** The change improves wording, presentation, readability or general practice without changing an operating or review decision.
+- **Withdrawn.** A specific clause, exception, figure, table or scope boundary rules out the concern. Cite that counterevidence. For disagreements, preserve the meaning of each position and explain the decision.
+- **Use one finding per decision.** Identify the object, triggering state, decision point and outcome of acceptance or rejection. Combine comments about the prerequisites, misused evidence, consequences and retest of that decision. Keep the counterexample, both sides of a text and diagram conflict, and any necessary timing relationships in the four formal fields. Preserve every original subpoint and test detail in the source record.
+- **Test whether to split.** Separate A and B only if fixing A would still leave an independent decision vulnerable to B. If B restates A or supplies an observation, proof of state or way to close A, retain it as evidence for A. A parent finding may be split into numbered subitems. Avoid grouping unrelated decisions under one broad heading or giving separate ranks to a decision's premise and outcome.
+- **Trace every source.** Map each original ID or explicitly split sub-ID to exactly one confirmed, unverified, editorial or withdrawn item. List every contributing ID after a merge. The audit record cannot substitute for key facts in the formal list.
 
-### 先定级
+## 3. Assign priority and choose the first three revisions
 
-只对证实的缺口判断紧迫性。核心依据是文件允许的错误决定和后果前的最后一次拦截机会。禁止把设备固有危险、文档篇幅、角色票数或假设中的多次失效当成优先依据。
+### Determine urgency first
 
-|级别|成立条件|降级或转待核|
-|---|---|---|
-|P0 立即提请阻断文件放行|三项同时满足。文件明示了错误或冲突路径。沿该路径直接暴露于严重人身、关键服务中断或不可逆损害。到达该后果前无文件内有效阻挡。逐条写出指向、后果和未拦截位置，由授权人复核。|需要额外假设配置、权限或多重故障才会严重失效时，不判 P0。允许为零。|
-|P1 执行前修订|能给出具体输入、会被误判为允许的决定，以及直接受影响的人员、供能、保护、关键控制权或任务交付。文件的下一道核验无法在产生实质影响前纠正。|只有填表不完整、存在歧义却没有改变结果的反例，或还有明确的独立核验足以拦住时，不判 P1。|
-|P2 计划修订|有具体复核、追溯、重复性或效率缺口，实际决定仍受有效约束，或缺口只影响记录质量。|缺失的记录本身决定能否放行且具备 P1 的影响时，重看 P1。|
-|P3 编辑建议|仅改善表达或版式，留在附录。|待核和撤回另列，不占名次。|
+Assess urgency only for confirmed gaps. Focus on the mistaken decision the document permits and the last opportunity to prevent its consequences. Disregard inherent equipment hazards, document length, reviewer votes and hypothetical combinations of failures when assigning priority.
 
-证据不足以支持判断时，保留已证实的文件问题，另标未知条件和核实方。不得用降低级别掩盖证据不足。不按比例凑各级数量。
+| Priority | Evidence required | When to reconsider |
+| --- | --- | --- |
+| P0. Immediately request a hold on document release | All three conditions must hold. The document explicitly provides an erroneous or conflicting path. Following it directly exposes people to serious injury, puts critical service at risk of interruption or risks irreversible damage. The document contains no effective safeguard before that consequence. Cite the path, consequence and point where a safeguard is missing for an authorized person to review. | Exclude P0 if the severe outcome requires extra assumptions about configuration, permissions or multiple failures. Zero P0 findings is acceptable. |
+| P1. Revise before execution | Specify an input, the decision that would mistakenly be allowed and the direct effect on people, supply, protection, critical control authority or task delivery. The next documented check cannot correct the error before a material impact. | Exclude P1 for incomplete paperwork alone, ambiguity with no counterexample that changes the outcome, or an explicit independent check that would prevent the impact in time. |
+| P2. Schedule a revision | Identify a specific gap in review, traceability, repeatability or efficiency. Effective constraints still govern the decision, or the gap affects only record quality. | Reconsider P1 if the missing record itself determines release and the effect meets the P1 conditions. |
+| P3. Editorial suggestion | Wording or presentation changes only. Keep these in the appendix. | List unverified and withdrawn items separately. Neither occupies a rank. |
 
-### 再选三处，用第四、第五处检验取舍
+If evidence is insufficient, retain the confirmed document gap and name the unknown conditions and who must check them separately. Never hide uncertainty by lowering a priority. Do not set quotas for any priority.
 
-1. **先列完整候选。** 对每个候选问「照现稿走到哪一刻，哪项证据不足，读者却仍可作什么决定？哪条后文能及时阻止它？」找不到支持就回到裁决。去掉已有拦截能消除的后果。
-2. **作成对比较。** 如果只能改甲或乙，写出放弃另一处会留下的最严重且可信的直接后果。P0 先行。同级先保护人身和不可逆边界，再保护关键服务连续性、独立防护及控制权限，然后考虑任务结果和交付。后果相当时，优先文内明确可达、常规路径或明确分支会遇到的失误，优先影响前无独立拦截、事后难以纠正的缺口。推测的概率和严重度不得相乘打分。
-3. **逐一选入，重看剩余风险。** 假设第一处已按最小方案修好，再问第二处还能独立阻止哪次误判。重复到第三和第五处。前项修好后已能阻止的同一误判，回归该项的证据或复验。若另有独立决定，按剩下的实际后果重新比较，不能因主题相近直接排除。全部 P0 均须显列。
-4. **检查替换。** 让排在前三之外的最强候选挑战第三条，再让其余最强候选挑战第五条。哪次替换会让更严重且有文证的误判重新出现？按此调整并记录两处分界理由。无差别时依次按作用范围、原文先后、中性编号确定。条目不足不凑数。
-5. **检查自足性。** 只读每条正式问题的位置、事实、修订和复验，须能还原具体对象、决定前提和误判结果。特别检查从多条合出的条件是否被抽象掉，反例能否区分正常与失败。标题、定级理由和附件均不能替四栏补证。每条只针对一个决定，语言简洁，不靠加长前三条覆盖更多话题。
+### Choose three revisions and test the choices against the next candidates
 
-## 四、先锁定，再交付三个层次
+1. **List all candidates.** For each, ask when a reader following the current text could still make a decision despite missing evidence. Which later clause would stop it in time? Reconsider any finding that lacks support. Remove consequences a safeguard already prevents.
+2. **Compare candidates in pairs.** If only A or B could be fixed, state the most serious credible direct consequence of leaving each one unresolved. Place P0 first. Within a priority, protect people and irreversible boundaries first, then critical service continuity, independent protection and control authority, then task outcomes and delivery. For comparable consequences, favor errors explicitly reachable on a routine path or stated branch, especially when there is no independent check before impact and correction afterward is difficult. Never multiply speculative likelihood and severity to produce a score.
+3. **Choose one at a time and reassess remaining risk.** Assume the smallest revision to the first item is complete. Which mistaken decision could the next revision still prevent independently? Repeat through the third and fifth selections. Fold any error already prevented by an earlier fix into that item's evidence or retest. Reassess independent decisions by their remaining consequences, even when they share a topic. Show every P0 explicitly.
+4. **Test substitutions.** Compare the strongest candidate outside the top three against rank three. Then compare the strongest remaining candidate outside the top five against rank five. Which substitution would expose the more serious mistake supported by the document? Adjust the order and record the reasons at both cutoffs. Break ties by scope of impact, then order in the original document, then neutral ID. Leave short lists short.
+5. **Check that each entry stands on its own.** A reader using only the four fields of location, facts, revision and retest must be able to reconstruct the object, decision conditions and mistaken outcome. Check whether merging lost specific conditions and whether the counterexample distinguishes success from failure. Titles, priority explanations and attachments cannot supply missing evidence. Keep each item concise and limited to one decision. Do not expand the first three items to cover extra topics.
 
-独立汇总人先锁定裁决、顺序和四栏证据。协调人再恢复来源、分数和原审查记录，校验去向。三层共用同一问题编号，只生成一份正式清单。
+## 4. Lock the ranking and deliver three levels of detail
 
-1. **管理摘要**。文件、版本、原分数和结论，一句话说明最先需要纠正的判断。按清单顺序取前三条，写优先级、可能误判、最小改动、位置和本次修订独立防住的后果。另显全部未展示的 P0 和关键待核。没有足够条目就少列。
-2. **工程整改**。突出同一清单前五项，继续列完其余证实项。每条含编号、级别、级别理由、文内位置、事实与误判、最小文件修订、纸面复验输入与应得结果、来源号。按责任岗位安排复核。给出两处分界理由，条数不足时注明。
-3. **审计附录**。保留材料边界、十项原分和理由、四项关键缺陷、原工程检查、各专业边界与意见、常态与异常走读、分歧和非正式项、每个来源到去向的映射。未收到的字段标「未提供」。不得把匿名来源或历史核查题向排序人提前披露。
+The independent reviewer first locks the dispositions, order and evidence in the four fields. The coordinator then restores the sources, scores and original review records and verifies where each finding went. Use one formal list with the same IDs at all three levels.
 
-完备性只沿用原 10 分制，逐项为 0、0.5、1。04、05、06 各须有直接支持该项的可核图证才可能得 1 分。仅文字最多 0.5 分，未达半分条件为 0。发现给分依据冲突送回原评分人，保留前后记录，汇总人不得加扣分。
+1. **Management summary.** Identify the document and revision. Give the original score and verdict. State in one sentence which judgment most needs correction. For up to three findings in order, give the priority, possible mistaken decision, minimum change, location and consequence that this fix independently prevents. Separately show any remaining P0 findings and all critical unverified issues. Include fewer than three findings when warranted.
+2. **Engineering findings.** Highlight the first five entries in that list and include all remaining confirmed findings in order. Each entry needs an ID, priority and rationale, document location, facts and mistaken decision, minimum document revision, paper retest inputs and expected outcome, and source IDs. Assign review by responsible role. Explain both ranking cutoffs or indicate where too few findings exist to compare.
+3. **Audit appendix.** Preserve the scope of evidence, original scores and reasons for all ten criteria, the four critical defect checks, original engineering checks, each specialist's scope and findings, normal and exception walkthroughs, disagreements, informal observations and a complete map from sources to dispositions. Mark missing fields **Not provided**. The reviewer ranking the findings must not learn the identities behind neutral IDs or see historical test questions before the order is locked.
 
-## 五、复测时的约束
+Retain the original completeness score out of 10. Each item earns 0, 0.5 or 1. Criteria 04, 05 and 06 each require verified visual evidence directly supporting that criterion to earn 1. Text alone earns at most 0.5, and failure to meet the half-point threshold earns 0. Refer conflicts in the scoring evidence back to the original scorer. Preserve both records. The independent reviewer cannot add or subtract points.
 
-工程风险基准由未看过评审的独立人只读同版材料，在判卷之前封存每份三个最重要的具体问题、风险依据、最低充分语义和反例。历史题与新基准分别报告。对所有稿件使用同一批意见、同一题集和同一判据。排序锁定后才由独立核查人读取题目，隐藏名次及版本。只按正式问题的位置、事实、修订、复验四栏判断。需要组合证据时取足以命中的最早前缀，记录支撑项和最后所需名次。按每份前 3、前 5 和全量分别统计覆盖题数与总题数，列出新增、退失和未命中，勿用摘要、标题或附录补分。若仅测试排序，冻结每一条的内容和边界，单独报告。题目覆盖率不能证明安全性或全部问题的准确率。
+## 5. Retest the ranking
+
+For the engineering risk benchmark, an independent reader who has seen no reviews examines only the same revision of the source material. Before grading, lock the three most important concrete issues for each document, the risk rationale, the minimum meaning a finding must convey to count and a counterexample. Report historical questions and the new benchmark separately.
+
+Use the same review inputs, questions and grading criteria for every candidate report. Only after the ranking is locked may the independent judge see the questions. Hide ranks and report versions from the judge. Assess only the location, facts, revision and retest in the formal findings. If evidence must be combined, find the shortest prefix of the ranked list that supplies enough evidence. Record the supporting items and last rank required.
+
+For each document, report the number of questions covered over the total at the top three, top five and full list. Identify gains, losses and misses. Summaries, titles and appendices cannot earn credit. To test ranking alone, freeze each item's content and boundaries and report that comparison separately. Coverage cannot establish safety or the accuracy of all findings.

@@ -1,3 +1,3 @@
 name: dcfg-3p-discipline
-description: 按暖通、电气、弱电、消防或数据中心经理的职责，独立审查数据中心 3P 程序（SOP、MOP、EOP）的操作内容、专业判断及跨系统交接。用于专业复核，不做完备性评分，不授权现场操作。
+description: "Independently review data center SOPs, MOPs and EOPs from the perspective of an HVAC, electrical, low-voltage systems and controls or fire protection specialist, or a data center manager. Check procedural steps, technical decisions and handovers between systems. This role neither scores completeness nor authorizes field work."
 license: MIT
